@@ -1,0 +1,2 @@
+PermissionGroupNotification = "Allow notifications to receive alerts about new game guides and events.";
+NSUserTrackingUsageDescription = "This identifier will be used to deliver personalized ads to you.";
